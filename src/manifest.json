@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Media Stream Saver",
+  "version": "0.1.0",
+  "description": "Расширение для поиска и скачивания открытых видео со страниц.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Media Stream Saver"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "downloads",
+    "webRequest"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}

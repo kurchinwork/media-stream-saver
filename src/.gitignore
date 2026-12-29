@@ -1,0 +1,14 @@
+# Настройки IDE (WebStorm)
+.idea/
+*.iml
+
+# Системные файлы (Windows / macOS)
+.DS_Store
+Thumbs.db
+
+# Зависимости и сборки
+node_modules/
+dist/
+*.zip
+*.crx
+*.pem
